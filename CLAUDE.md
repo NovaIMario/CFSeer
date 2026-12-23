@@ -17,6 +17,7 @@ Predicts tags and difficulty of Codeforces problems (TF-IDF, logistic and linear
 Render deploys it.
 
 ## Watch out
+- SQLAlchemy stays below 2.1 (`requirements.txt`): 2.1 looks for the driver `psycopg` by default, and we install `psycopg2`.
 - Newer, better versions of both models are in the repo CCCoach. Improve them there.
 - The `.pkl` files are the trained models: only replace them after comparing results.
 - AlgoReady calls `/predict-rating`: don't change its answer format.
